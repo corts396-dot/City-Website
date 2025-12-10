@@ -1,0 +1,244 @@
+.s{
+    text-align: center;
+    color: aliceblue;
+}
+header{
+    background-color: rgb(248, 38, 38);
+    padding: 5px;
+}
+body{
+    margin: 0px;
+}
+a{
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    background-color: black;
+    padding: 3px;
+    border-radius: 15px;
+    
+}
+a:hover{
+    background-color: white;
+    color: rgb(0, 0, 0);
+    cursor: url("icons8-wind-turbine-25.png"), auto;
+        transition: 
+        background-color 0.5s ease, 
+        color 0.5s ease;
+    transition-delay: 0.2s; 
+}
+.f{
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    background-color: black;
+    padding: 3px;
+    border-radius: 15px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+.sp{
+    text-align: center;
+    font-size: larger;
+}
+img{
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+    color: black;
+}
+.ice{
+    text-align: center;
+    font-size: large;
+}
+.pics{
+    display: flex;
+    justify-content: center;
+}
+.copy{
+    font-size: smaller;
+    text-align: center;
+}
+.bigfont{
+    font-size: x-large;
+    text-align: center;
+}
+.texas{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.googlefont1{
+  font-family: "Science Gothic", sans-serif;
+  font-optical-sizing: auto;
+  text-align: center;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "wdth" 100,
+    "CTRS" 0;
+}
+.google{
+  font-family: "Cabin Sketch", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.googlebold{
+  font-family: "Cabin Sketch", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  text-align: center;
+  font-size: x-large;
+}
+.coin{
+    margin: 10px;
+}
+.unlist{
+    display: flex;
+    justify-content: center;
+    color: rgb(0, 0, 0);
+    background-color: rgb(28, 103, 224);
+    max-width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 20px;
+    font-size: larger;
+}
+.listy{
+    font-size: x-large;
+    text-align: center;
+}
+.eventpics{
+    display: flex;
+}
+.pdf{
+    display: flex;
+    justify-content: center;
+}
+.familypics{
+    display: flex;
+}
+.luckfont{
+  font-family: "Luckiest Guy", cursive;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+  font-size: x-large;
+}
+.orderlist{
+    display: flex;
+    justify-content: center;
+    background-color: aqua;
+    border-radius: 25px;
+    padding: 1px;
+    max-width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.ms{
+   font-size: larger; 
+   text-align: center;
+   background-color: red;
+   border-radius: 5px;
+   max-width: fit-content;
+   margin-left: auto;
+   margin-right: auto;
+   padding: 5px;
+}
+.mss{
+       font-size: larger; 
+   text-align: center;
+   background-color: rgb(0, 217, 255);
+   border-radius: 5px;
+   max-width: fit-content;
+   margin-left: auto;
+   margin-right: auto;
+   padding: 5px;
+}
+.ytvid{
+    display: flex;
+    justify-content: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+.ourdor{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+}
+
+        table {
+            border-collapse: collapse; /* Essential: makes the borders single-line instead of double-line */
+            width: 100%; /* Optional: Makes the table take up the full width */
+            margin: 10px;
+        }
+        
+        th, td {
+            padding: 8px; /* Optional: Adds space inside the cells */
+            text-align: left; /* Optional: Aligns text to the left */
+        }
+        /* CSS to add borders */
+        table, th, td {
+            border: 1px solid black;
+        }
+        
+        table {
+            border-collapse: collapse; 
+            width: 100%;
+        }
+        
+        th, td {
+            padding: 8px;
+            text-align: left;
+        }
+        .fact{
+            text-align: center;
+            margin: 5px;
+            background-color: aquamarine;
+            border-radius: 15px;
+            max-width: fit-content;
+            font-size: large;
+            padding: 5px;
+        }
+        .inputt{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            margin-left: auto;
+            margin-right: auto;
+            text-align: center;
+        }
+        .dots{
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            text-align: center;
+        }
+        .inputs{
+            display: flex;
+            justify-content: center;
+            margin-left: auto;
+            margin-right: auto;
+            background-color: aqua;
+            max-width: fit-content;
+            padding: 10px;
+            border-radius: 8px;
+            gap: 10px;
+        }
+        .question{
+            text-align: center;
+            background-color: aqua;
+            max-width: fit-content;
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            margin-left: auto;
+            margin-right: auto;
+            padding: 3px;
+        }
